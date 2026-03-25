@@ -34,6 +34,7 @@ Since then, coffee culture has spread to every corner of the known universe. Thi
 | Nebula Noir | Kepler-442b | Deep, mysterious, cocoa notes | ★★★★★ |
 | Red Dwarf Roast | Proxima b | Earthy, bold, slightly spicy | ★★★☆☆ |
 | Quantum Blend | Space Station Zeta-9 | Changes flavor with each sip | ★★★★★ |
+| Andromeda Arabica | Andromeda Galaxy | Floral, luminous, tastes like starlight | ★★★★★ |
 
 ---
 
