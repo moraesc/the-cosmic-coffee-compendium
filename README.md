@@ -1,6 +1,6 @@
 # ☕ The Cosmic Coffee Compendium
 
-> *"In space, no one can hear you brew."*
+> *"In space, no one can hear you brew... but everyone can smell it."*
 
 Welcome to the **Cosmic Coffee Compendium** — the galaxy's most comprehensive (and fictional) guide to interstellar coffee culture. Whether you're sipping a Nebula Latte on Mars or pulling a double shot of Dark Matter Espresso near the Andromeda Galaxy, this is your definitive reference.
 
