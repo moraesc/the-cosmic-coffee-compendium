@@ -13,7 +13,8 @@ Welcome to the **Cosmic Coffee Compendium** — the galaxy's most comprehensive 
 3. [Brewing Methods of the Future](#-brewing-methods-of-the-future)
 4. [Famous Cosmic Cafés](#-famous-cosmic-cafés)
 5. [The Universal Coffee Rating Scale](#-the-universal-coffee-rating-scale)
-6. [Contributing](#-contributing)
+6. [Interstellar Coffee Etiquette](#-interstellar-coffee-etiquette)
+7. [Contributing](#-contributing)
 
 ---
 
