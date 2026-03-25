@@ -58,7 +58,8 @@ Popular on the outer rim colonies. Coffee is brewed using ice harvested from Eur
 - **The Event Horizon** — Located at the edge of a black hole. Time dilation means your coffee stays hot forever. *(Reservations required 3 years in advance.)*
 - **Brew-topia Station** — The largest floating café in the asteroid belt. Known for its panoramic views and zero-G latte art competitions.
 - **The Grounded Bean** — Earth's last remaining "traditional" café, preserved as a historical landmark in Neo-Tokyo.
-- **Stardust & Sips** — A cozy spot on Mars Colony 7. Famous for their Red Dust Cappuccino.
+- **Stardust & Sips**
+- **The Wormhole Roastery** — Step in on Jupiter, step out on Saturn. Their signature Wormhole Whirl blends beans from both planets in a single cup. — A cozy spot on Mars Colony 7. Famous for their Red Dust Cappuccino.
 
 ---
 
