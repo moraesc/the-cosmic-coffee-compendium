@@ -74,6 +74,15 @@ Popular on the outer rim colonies. Coffee is brewed using ice harvested from Eur
 
 ---
 
+## 🎩 Interstellar Coffee Etiquette
+
+- Never microwave coffee. Not even in zero gravity. *Especially* not in zero gravity.
+- On Titan, it is customary to clink mugs three times before the first sip.
+- Vulcan traders consider it rude to add sugar. Respect local customs.
+- Always tip your barista — in any currency accepted in the local star system.
+
+---
+
 ## 🤝 Contributing
 
 Found a new cosmic café? Discovered an alien bean variety? Invented a brewing method that defies physics?
