@@ -21,7 +21,9 @@ Welcome to the **Cosmic Coffee Compendium** — the galaxy's most comprehensive 
 
 In the year 2187, humanity's first deep-space colonists discovered that the one thing they missed most about Earth wasn't sunsets, gravity, or even pizza — it was **good coffee**. The first interplanetary trade agreement wasn't about minerals or technology. It was about beans.
 
-Since then, coffee culture has spread to every corner of the known universe. This compendium documents it all.
+Since then, coffee culture has spread to every corner of the known universe. The Great Bean Rush of 2203 saw thousands of ships racing to Kepler-442b after rumors of a naturally caffeinated atmosphere. Most returned empty-handed, but a few lucky crews brought back the now-legendary Nebula Noir beans.
+
+This compendium documents it all.
 
 ---
 
