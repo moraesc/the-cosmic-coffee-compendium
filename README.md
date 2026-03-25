@@ -71,6 +71,7 @@ Popular on the outer rim colonies. Coffee is brewed using ice harvested from Eur
 | 🌗 | Acceptable — fine for a Tuesday |
 | 🌖 | Good — would order again |
 | 🌕 | Transcendent — briefly saw the fabric of spacetime |
+| 💥 | Supernova — ascended to a higher plane of existence. Requires waiver. |
 
 ---
 
