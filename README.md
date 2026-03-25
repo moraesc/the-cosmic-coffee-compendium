@@ -90,3 +90,7 @@ Open a pull request! This compendium grows with every contribution from across t
 *Made with ❤️ and ☕ by the Interstellar Barista Guild*
 
 *Last updated: Stardate 2026.084*
+
+---
+
+> ⚠️ **Disclaimer:** No astronauts were over-caffeinated in the making of this compendium. Side effects of cosmic coffee may include time dilation, spontaneous philosophizing, and an irresistible urge to name stars after espresso drinks.
