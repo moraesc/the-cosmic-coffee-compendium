@@ -87,6 +87,6 @@ Open a pull request! This compendium grows with every contribution from across t
 
 ---
 
-*Made with ❤️ and ☕ by the Interstellar Barista Guild*
+*Made with ❤️ and ☕ by the Interstellar Barista Guild, Local Chapter 42 — "Serving the Milky Way since 2187"*
 
 *Last updated: Stardate 2026.084*
