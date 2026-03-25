@@ -48,6 +48,9 @@ Superheats water to plasma state for exactly 0.003 seconds before cooling. Extra
 ### Quantum Infusion
 Places coffee grounds in a state of quantum superposition — simultaneously brewed and unbrewed — until observed. The act of tasting collapses the wave function into the perfect cup.
 
+### Solar Flare Extraction
+Harnesses the power of a nearby star to flash-brew coffee in microseconds. The beans are exposed to a controlled solar flare, producing an incredibly bright and citrusy cup. Only available within 1 AU of a star.
+
 ### Cryo-Drip
 Popular on the outer rim colonies. Coffee is brewed using ice harvested from Europa's subsurface ocean. Takes 72 hours. Worth every minute.
 
