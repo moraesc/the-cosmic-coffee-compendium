@@ -2,18 +2,54 @@
 
 > *"In space, no one can hear you brew."*
 
-Welcome to the **Cosmic Coffee Compendium** — the galaxy's most comprehensive (and fictional) guide to interstellar coffee culture. Whether you're sipping a Nebula Latte on Mars or pulling a double shot of Dark Matter Espresso near the Andromeda Galaxy, this is your definitive reference.
+Welcome to the **Cosmic Coffee Compendium** — a playful, fictional guide to interstellar coffee culture. Explore alien beans, impossible brewing methods, and cafés scattered across the galaxy, then help expand the universe with your own coffee-inspired creations.
+
+## Overview
+
+This repository is a Markdown-only compendium: the entire guide lives in this README. There is no application to install, build, or run.
+
+Inside, you'll find:
+- **Galactic lore** — the origin story of humanity's interstellar coffee obsession.
+- **Beans, brews, and cafés** — fictional varieties, futuristic techniques, and places to grab a cosmic cup.
+- **A universal rating scale** — a shared language for everything from engine coolant to transcendent espresso.
+
+The settings and brewing methods are imaginative worldbuilding, not real-world coffee-making or safety instructions.
 
 ---
 
 ## 🚀 Table of Contents
 
-1. [Origin Story](#-origin-story)
-2. [The Galactic Bean Index](#-the-galactic-bean-index)
-3. [Brewing Methods of the Future](#-brewing-methods-of-the-future)
-4. [Famous Cosmic Cafés](#-famous-cosmic-cafés)
-5. [The Universal Coffee Rating Scale](#-the-universal-coffee-rating-scale)
-6. [Contributing](#-contributing)
+1. [Overview](#overview)
+2. [Getting Started](#getting-started)
+3. [Origin Story](#-origin-story)
+4. [The Galactic Bean Index](#-the-galactic-bean-index)
+5. [Brewing Methods of the Future](#-brewing-methods-of-the-future)
+6. [Famous Cosmic Cafés](#-famous-cosmic-cafés)
+7. [The Universal Coffee Rating Scale](#-the-universal-coffee-rating-scale)
+8. [Contributing](#-contributing)
+
+---
+
+## Getting Started
+
+### Read on GitHub
+
+No setup or account is needed to read the guide. Use the table of contents above to jump to a topic, or start with the [Origin Story](#-origin-story) and explore from there.
+
+### Explore locally
+
+If you'd like an offline copy, install [Git](https://git-scm.com/downloads), then run:
+
+```sh
+git clone https://github.com/moraesc/the-cosmic-coffee-compendium.git
+cd the-cosmic-coffee-compendium
+```
+
+Open `README.md` in a text editor or Markdown viewer. No dependencies, environment variables, or build commands are required.
+
+### Make your first contribution
+
+Fork this repository on GitHub, edit `README.md` in your fork to add a bean, brewing method, café, or lore detail, and open a pull request back to this repository. Follow the [contributing ground rules](#-contributing) and keep the playful, fictional tone.
 
 ---
 
